@@ -82,10 +82,6 @@
     dialogKind = '';
     if (lastFocus?.isConnected) lastFocus.focus();
   });
-  $$('[data-info="preview"]').forEach(link => link.addEventListener('click', event => {
-    event.preventDefault();
-    openDialog('About this private preview', '<p>This is the proposed new Exodus Recovery website. The main exodusrecovery.org website has not been replaced.</p><p>The phone links dial the numbers supplied by Exodus. Donation links open the existing live Stripe checkout or the current monthly giving page.</p><p>The contact form sends inquiries through FormSubmit to the Exodus Zoho mailbox. The mailbox owner activated this preview and confirmed a received inquiry on December 2, 2026. Delivery from the main domain will be checked after the new website is deployed there.</p><a class="button outline" href="/privacy/">Read the privacy notice</a>');
-  }));
   $$('[data-call-options]').forEach(link => link.addEventListener('click', event => {
     event.preventDefault();
     openDialog('Choose your language', '<p>Call the team member who can help in your preferred language.</p><div class="call-options"><a href="tel:+15719822395"><strong>English</strong><span>(571) 982-2395</span></a><a href="tel:+14455008065"><strong lang="ru">Русский</strong><span>(445) 500-8065</span></a><a href="tel:+14455008065"><strong lang="uk">Українська</strong><span>(445) 500-8065</span></a></div>', 'calls');
@@ -171,58 +167,5 @@
     if (Math.abs(delta) > 55) showPhoto(currentPhoto + (delta < 0 ? 1 : -1));
     touchX = null;
   }, { passive: true });
-
-  const form = $('#contact-form');
-  if (form) {
-    $$('[data-for]').forEach(link => link.addEventListener('click', () => {
-      $('#contact-for').value = link.dataset.for;
-    }));
-    $$('[data-interest]').forEach(link => link.addEventListener('click', () => {
-      const message = $('#contact-message');
-      if (!message.value) message.value = `I would like to learn more about ${link.dataset.interest.toLowerCase()}.`;
-    }));
-    function preferredContact() {
-      const preferPhone = $('[name="preferred-contact"]:checked', form).value === 'phone';
-      $('#contact-phone').required = preferPhone;
-      $('#contact-phone').setCustomValidity('');
-      $('#contact-email').required = !preferPhone;
-      $('#phone-optional').textContent = preferPhone ? '' : '(optional)';
-      $('#email-optional').textContent = preferPhone ? '(optional)' : '';
-    }
-    $$('[name="preferred-contact"]').forEach(input => input.addEventListener('change', preferredContact));
-    let sending = false;
-    form.addEventListener('submit', event => {
-      const name = $('#contact-name');
-      const phone = $('#contact-phone');
-      name.value = name.value.trim();
-      phone.value = phone.value.trim();
-      $('#contact-email').value = $('#contact-email').value.trim();
-      name.setCustomValidity(name.value ? '' : 'Please enter your name.');
-      phone.setCustomValidity(phone.required && !phone.value ? 'Please enter a phone number so we can call you.' : '');
-      if (sending || !form.reportValidity()) {
-        event.preventDefault();
-        return;
-      }
-      sending = true;
-      const button = $('button[type="submit"]', form);
-      button.disabled = true;
-      button.textContent = 'Opening verification…';
-      $('.form-status', form).textContent = 'Continue on FormSubmit to finish the verification step.';
-      // Allow the native HTTPS POST. A success message here would not prove delivery.
-    });
-    form.addEventListener('input', () => {
-      $('#contact-name').setCustomValidity('');
-      $('#contact-phone').setCustomValidity('');
-      $('.form-status', form).textContent = '';
-    });
-    window.addEventListener('pageshow', () => {
-      sending = false;
-      const button = $('button[type="submit"]', form);
-      button.disabled = false;
-      button.textContent = 'Continue to send message';
-      $('.form-status', form).textContent = '';
-    });
-    preferredContact();
-  }
 
 })();

@@ -1,6 +1,6 @@
 # Exodus Recovery — production candidate
 
-Prepared December 2, 2026. This code is a candidate for the existing Vercel site; the public domain has not been redeployed by this work.
+Prepared December 2, 2026. The approved redesign at e6a8402 was published to the existing main domain after Preview validation. The direct contact form update is prepared separately for validation before publication.
 
 ## What is included
 
@@ -18,23 +18,13 @@ Contact options:
 
 The mobile call button opens a language choice. These are direct telephone links. No toll-free number, IVR, forwarding account, paid telephone subscription or business hours have been provisioned.
 
-## Contact form and Zoho
+## Direct contact form update — December 2, 2026
 
-The form performs a native HTTPS POST to FormSubmit and is configured for **info@exodusrecovery.org**. The existing Zoho mailbox remains the destination. The form does not use the legacy SMTP handler or require a Zoho password in frontend code.
+The form now posts to the same-site `/api/send-contact` handler. Visitors stay on the website and see confirmation after Zoho SMTP accepts the message for the configured recipient. No FormSubmit activation, reCAPTCHA, external page, or visitor email confirmation is involved. SMTP acceptance is not proof the email was read or passed mailbox filtering.
 
-Fields include name, phone/email, preferred response channel, preferred language, who the inquiry is for, and an optional brief message. Default reCAPTCHA stays enabled; an empty honeypot provides an additional spam signal. There is no autoresponse.
+The existing Production-scoped `ZOHO_SMTP_HOST`, `ZOHO_SMTP_PORT`, `ZOHO_SMTP_USER`, `ZOHO_SMTP_PASS`, and `CONTACT_TO_EMAIL` settings stay server-side. No environment files are needed for the local build or tests. Name and the preferred contact channel are required; the other contact method and a message are optional. Reply-To is set only for a valid visitor email. Sender, recipient, and subject are controlled by the server.
 
-**Preview activation and mailbox delivery confirmed on December 2, 2026.** The owner activated FormSubmit for https://exodus-recovery-design-2026.kostyaexodus.chatgpt.site/ and supplied a screenshot of an inquiry received at info@exodusrecovery.org in the existing Zoho mailbox. The delivered inquiry included the selected language and contact preference, and its Reply-To contained the submitted visitor email. This confirms that specific preview inquiry reached the mailbox; it does not yet verify every optional-field combination or the production domain. After moving to the main domain, check delivery from that origin and complete another activation only if FormSubmit requests it. The thank-you redirect alone is not proof of delivery.
-
-The thank-you page intentionally does not claim that an email was delivered or read. The privacy page identifies FormSubmit, Zoho, payment processing and optional YouTube playback.
-
-Official references:
-
-- https://formsubmit.co/
-- https://formsubmit.co/documentation
-- https://formsubmit.co/help
-- https://formsubmit.co/privacy.pdf
-- https://www.zoho.com/privacy.html
+Validation, a honeypot, origin checks, and a bounded per-instance request throttle run without visitor challenges. The throttle is best-effort and not a distributed rate limit. SMTP errors and credentials are not exposed or logged. A failed or uncertain request keeps the form contents and offers direct contact options. The privacy notice describes the current Vercel and Zoho flow.
 
 ## Donations
 
@@ -59,7 +49,7 @@ npm test
 npm run dev
 ```
 
-The local preview serves the static website on port 4173. It deliberately returns a clear 503 for local `/api/` requests and does not create payments. API behavior is covered by injected mock tests. The contact form still points to the live external FormSubmit endpoint, so do not submit it during an offline UI-only test.
+The local preview serves the static website on port 4173. It deliberately returns a clear 503 for local `/api/` requests and does not create payments. API behavior is covered by injected mock tests. The local preview does not send contact messages. Contact handler tests use injected mail transports and never send real email.
 
 `vercel.json` uses Other (`framework: null`), `npm run build`, output directory `dist`, and the root `api/` functions. Keep Vercel's Root Directory at the repository root. The old catch-all SPA rewrite is removed because gallery, stories, video and return pages now exist as real static routes. Redirects preserve the old logo, gallery image, portrait and Feliks video URLs. The old social banner and before/after composite also remain available at their previous paths.
 
@@ -73,24 +63,16 @@ The local preview serves the static website on port 4173. It deliberately return
 - Checked the existing live Stripe one-time and monthly checkout pages without completing a payment.
 - Owner confirmed FormSubmit activation and actual mailbox delivery from the private preview on December 2, 2026.
 
-## Deployment and remaining access
+## Deployment history and rollout
 
-Original repository: `https://github.com/exodusrecovery/exodus-recovery-site`.
-Base commit: `b82221c307b92e08f765b14103b5a009322eec62`.
-Prepared branch: `redesign/exodus-2026`.
+Repository: `https://github.com/exodusrecovery/exodus-recovery-site`.
+The original redesign e6a8402 was checked on Vercel Preview, then published through main. Both existing Vercel projects remain in place; `exodus_recovery_ready_new` serves the main custom domain. Official GitHub CLI and Vercel CLI sign-in are configured.
 
-The owner successfully signed into the GitHub browser session. The remote branch `redesign/exodus-2026` was created, but both a media upload and a one-file upload stalled: GitHub's upload-job status request returned 404, and the branch still pointed to the unchanged base commit. CLI authentication could not finish because access to GitHub's API was unavailable in this execution environment. No replacement code or changes to the main domain were published through those attempts. The owner's Vercel session has not yet been verified.
+The backup branch `backup/exodus-before-redesign-20261202-141714` is preserved. The transfer command has already completed its purpose; do not run it again. Contact changes are built and tested separately, deployed to Preview, then checked with Production SMTP settings on a staged deployment that does not receive custom domains. Promote main only after those checks pass.
 
-The release includes `TRANSFER_TO_GITHUB.command` for running from the owner's Mac alongside the release files. It verifies the intended repository and a clean working tree, verifies that fetched `origin/main` still matches the reviewed base, restores the original video when using the compact package, builds and tests the unpacked release, then creates a new uniquely named branch, copies only the prepared files, then commits and pushes that new branch. It does not merge into main or change production. Run it with Bash; its optional first argument is the existing repository path. Its default is `~/Documents/exodus_recovery_ready_new`.
+Direct contact validation: 37 tests pass, including the existing 20 donation tests. Production SMTP connection and authentication succeeded without sending an email. A single owner-authorized test inquiry will verify actual receipt before publication.
 
-After that transfer, check the corresponding Vercel preview, verify delivery from that origin and Stripe return behavior, then promote the approved version. Preserve the existing production deployment for rollback.
-
-Only approved website assets and reviewed source files are included in the standalone release package. Local environment files and backups are excluded. This does not remove older repository history or rotate previously exposed account credentials; those changes belong in the owners' account settings.
-
-Vercel references:
-
-- https://vercel.com/docs/project-configuration/vercel-json
-- https://vercel.com/docs/functions/runtimes/node-js
+Environment files and backups are excluded from all prepared source changes.
 
 ## Compact download
 

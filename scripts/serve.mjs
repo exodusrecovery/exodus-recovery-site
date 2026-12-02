@@ -13,7 +13,7 @@ http.createServer(async (request, response) => {
     const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
     if (pathname.startsWith('/api/')) {
       response.writeHead(503, { 'Content-Type':'application/json', 'Cache-Control':'no-store' });
-      response.end(JSON.stringify({ error:{code:'local_preview',message:'Payment functions run on Vercel. This local preview does not create payment sessions.'} }));
+      response.end(JSON.stringify({ error:{code:'local_preview',message:'Contact and payment functions run on Vercel. This local preview does not send email or create payments.'} }));
       return;
     }
     let file = path.resolve(root, '.' + pathname);
