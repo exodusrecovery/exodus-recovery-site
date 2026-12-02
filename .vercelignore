@@ -1,0 +1,9 @@
+.env*
+**/*.bak*
+**/*.backup*
+api/api/
+src/
+public/
+server.mjs
+__tests__/
+node_modules/

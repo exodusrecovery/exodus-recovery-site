@@ -19,3 +19,11 @@ pnpm-debug.log*
 src/App.tsx.backup*
 src/App.tsx.bak*
 src/App.tsx.replaceback*
+
+# Local configuration and backup files
+.env*
+!.env.example
+*.bak
+*.bak.*
+*.backup
+*.backup.*

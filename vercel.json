@@ -1,12 +1,139 @@
 {
-  "rewrites": [
-    {
-      "source": "/api/(.*)",
-      "destination": "/api/$1"
-    },
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "headers": [
     {
       "source": "/(.*)",
-      "destination": "/"
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/logo-exodus.svg",
+      "destination": "/assets/logo.svg",
+      "permanent": true
+    },
+    {
+      "source": "/logo.svg",
+      "destination": "/assets/logo.svg",
+      "permanent": true
+    },
+    {
+      "source": "/videos/feliks.mp4",
+      "destination": "/assets/feliks-testimony.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/images/people/feliks.jpg",
+      "destination": "/assets/feliks.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/people/andrey.jpg",
+      "destination": "/assets/andrey.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/people/jessica.jpg",
+      "destination": "/assets/jessica.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/01.jpg",
+      "destination": "/assets/gallery-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/02.jpg",
+      "destination": "/assets/gallery-02.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/03.jpg",
+      "destination": "/assets/gallery-03.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/04.jpg",
+      "destination": "/assets/gallery-04.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/05.jpg",
+      "destination": "/assets/gallery-05.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/06.jpg",
+      "destination": "/assets/gallery-06.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/07.jpg",
+      "destination": "/assets/gallery-07.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/08.jpg",
+      "destination": "/assets/gallery-08.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/09.jpg",
+      "destination": "/assets/gallery-09.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/10.jpg",
+      "destination": "/assets/gallery-10.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/11.jpg",
+      "destination": "/assets/gallery-11.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/12.jpg",
+      "destination": "/assets/gallery-12.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/13.jpg",
+      "destination": "/assets/gallery-13.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/14.jpg",
+      "destination": "/assets/gallery-14.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/15.jpg",
+      "destination": "/assets/gallery-15.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/16.jpg",
+      "destination": "/assets/gallery-16.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallery/17.jpg",
+      "destination": "/assets/gallery-17.webp",
+      "permanent": true
     }
   ]
 }

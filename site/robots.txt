@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /donate/success/
+Disallow: /donate/canceled/
+Disallow: /contact/received/
+Sitemap: https://www.exodusrecovery.org/sitemap.xml

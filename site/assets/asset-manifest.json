@@ -1,0 +1,918 @@
+{
+  "version": 1,
+  "retrieved_at_utc": "2026-12-02T14:57:48.579163+00:00",
+  "notes": "Authentic current official site images and explicit user attachments. No stock or generated photos. All raster framing is preserved.",
+  "assets": [
+    {
+      "name": "gallery-01",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/01.jpg",
+      "source_filename": "01.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 11038889,
+      "source_sha256": "320510b536bb034ad6a47c67910dab75a96e0f9339ecf5c6102f8d1ff449de6c",
+      "source_encoded_dimensions": [
+        5032,
+        3416
+      ],
+      "source_display_dimensions": [
+        5032,
+        3416
+      ],
+      "description": "Two people posing together at an indoor event with a decorated backdrop.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-01.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1222,
+          "bytes": 244816,
+          "sha256": "caf8d64f71c87bdb3a59cdf30dbf6ea5148eac29a2ef94faadeebabf692870f1"
+        },
+        {
+          "filename": "gallery-01-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 652,
+          "bytes": 100100,
+          "sha256": "adccef984a2c7af98999cf974bfc344d0851df30b21f63b0681ce0d5729a048b"
+        }
+      ]
+    },
+    {
+      "name": "gallery-02",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/02.jpg",
+      "source_filename": "02.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 13571836,
+      "source_sha256": "65d8691fe156336c7bdf6368237f813db4851fa44c86930ec92849ec23cfdaf5",
+      "source_encoded_dimensions": [
+        5644,
+        3763
+      ],
+      "source_display_dimensions": [
+        5644,
+        3763
+      ],
+      "description": "Two adults and a baby together at an indoor event.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-02.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1200,
+          "bytes": 241518,
+          "sha256": "dddbed0dc1f3a34ee7234603848e291b8e93048dcef1e79d1b31a14d2ee93e8e"
+        },
+        {
+          "filename": "gallery-02-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 108542,
+          "sha256": "1631c6a38a6d8829a534bcf7642d0bbc8afa65f611ad5a4afcfd9faeb0c3753c"
+        }
+      ]
+    },
+    {
+      "name": "gallery-03",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/03.jpg",
+      "source_filename": "03.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 15315758,
+      "source_sha256": "69f972e356736a51fc53c9227724182df66146395332e49713827c65084c02e9",
+      "source_encoded_dimensions": [
+        5760,
+        3840
+      ],
+      "source_display_dimensions": [
+        5760,
+        3840
+      ],
+      "description": "Two people standing together in front of an event backdrop.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-03.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1200,
+          "bytes": 229596,
+          "sha256": "2fba61a06af271e921f36164914f6c3564ebf59e20dc507ceb9e11b858f75545"
+        },
+        {
+          "filename": "gallery-03-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 96520,
+          "sha256": "d28cba0d6fb3d4693ac342d44f4b81e8888835ece41cc4c4cfadb5007b3b6d45"
+        }
+      ]
+    },
+    {
+      "name": "gallery-04",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/04.jpg",
+      "source_filename": "04.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 10906891,
+      "source_sha256": "72507a7b1086328db0f6e1884522a36c27614056ab4045fae083bbf74ce2a989",
+      "source_encoded_dimensions": [
+        4313,
+        2875
+      ],
+      "source_display_dimensions": [
+        4313,
+        2875
+      ],
+      "description": "A person speaking into a microphone beside indoor holiday decorations.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-04.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1200,
+          "bytes": 283548,
+          "sha256": "85c3717bd6fb0c47d14d323d54685596f45c003d16511eb0ec6334dc4172ff2d"
+        },
+        {
+          "filename": "gallery-04-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 83820,
+          "sha256": "c2f7fb2fbee0a46d71e4467336c0a09dca462a3ad7175cfcea21252e89b5a93d"
+        }
+      ]
+    },
+    {
+      "name": "gallery-05",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/05.jpg",
+      "source_filename": "05.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 14602550,
+      "source_sha256": "795ae613bd17a362ccb78fe3d3096b7d96500b9ff87f0a0604881ec12a11197b",
+      "source_encoded_dimensions": [
+        3529,
+        5294
+      ],
+      "source_display_dimensions": [
+        3529,
+        5294
+      ],
+      "description": "A small group at an indoor holiday gathering.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-05.webp",
+          "mime_type": "image/webp",
+          "width": 1200,
+          "height": 1800,
+          "bytes": 402170,
+          "sha256": "fd31531c428bdf5edee6dd348de1f89b70fd6913d66ac0ef78b266c1e32e752b"
+        },
+        {
+          "filename": "gallery-05-960.webp",
+          "mime_type": "image/webp",
+          "width": 640,
+          "height": 960,
+          "bytes": 133618,
+          "sha256": "9c1ac2bd9285bb11c30d759638be17747029ceee4b5b98285b19bb48faac8f58"
+        }
+      ]
+    },
+    {
+      "name": "gallery-06",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/06.jpg",
+      "source_filename": "06.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 9571038,
+      "source_sha256": "9f18f1fb1ecdf236f0c59e426a3ad197242ed288bcb923786e59b04832a3b69b",
+      "source_encoded_dimensions": [
+        4715,
+        3840
+      ],
+      "source_display_dimensions": [
+        4715,
+        3840
+      ],
+      "description": "A person cooking outdoors at a community gathering.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-06.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1466,
+          "bytes": 215384,
+          "sha256": "cee669c3d9c3a5eaac5522ca7d07f1ae2dfb3ada1bb935b49c349cad717e7e93"
+        },
+        {
+          "filename": "gallery-06-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 782,
+          "bytes": 90450,
+          "sha256": "6222711fc12f3a78dd1bc2bcd2ff24ce1d0d7bbb85e213bad40780f9ac727fa7"
+        }
+      ]
+    },
+    {
+      "name": "gallery-07",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/07.jpg",
+      "source_filename": "07.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 9286129,
+      "source_sha256": "f0105df8d84a8ebba33bf48331b4acda9c4630ca28343501fcde7d4946264c47",
+      "source_encoded_dimensions": [
+        3546,
+        3834
+      ],
+      "source_display_dimensions": [
+        3546,
+        3834
+      ],
+      "description": "Two people standing together outside beneath a tree.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-07.webp",
+          "mime_type": "image/webp",
+          "width": 1665,
+          "height": 1800,
+          "bytes": 398304,
+          "sha256": "2d8e0738c65995d89ee8b4492a8671762802528efb7bfda2ad32009744e8b1f2"
+        },
+        {
+          "filename": "gallery-07-960.webp",
+          "mime_type": "image/webp",
+          "width": 888,
+          "height": 960,
+          "bytes": 166088,
+          "sha256": "06b6f9c479c8ae193b5c9a9289dd01f37aec51dfbe76ef3e51531e1f563a0138"
+        }
+      ]
+    },
+    {
+      "name": "gallery-08",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/08.jpg",
+      "source_filename": "08.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 278394,
+      "source_sha256": "9191d4e2b23a5da93292a1fbe9fe54826100332fff791af7c21588d133855422",
+      "source_encoded_dimensions": [
+        2048,
+        1306
+      ],
+      "source_display_dimensions": [
+        2048,
+        1306
+      ],
+      "description": "A group gathered together indoors.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-08.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1148,
+          "bytes": 229418,
+          "sha256": "c0448edbe0e7eb67c529a781baed687b1999fe4aa79b2bf127f7172f418c29f0"
+        },
+        {
+          "filename": "gallery-08-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 612,
+          "bytes": 99408,
+          "sha256": "dddb421289f6856061af52f655499ab3a7f8d8cb4bfffd219f2f5063a4cdaf69"
+        }
+      ]
+    },
+    {
+      "name": "gallery-09",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/09.jpg",
+      "source_filename": "09.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 151678,
+      "source_sha256": "c52fe4adfacbc20bf1ee513f7498631a7242ee8fc7201554e6d9d4d9d1993ce3",
+      "source_encoded_dimensions": [
+        960,
+        720
+      ],
+      "source_display_dimensions": [
+        960,
+        720
+      ],
+      "description": "A group standing together outdoors near trees.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-09.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 195176,
+          "sha256": "ac9e60108010715e91e28a2b01cf044394929d9cf87bb679d365920d2b0a6a1e"
+        },
+        {
+          "filename": "gallery-09-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 195176,
+          "sha256": "ac9e60108010715e91e28a2b01cf044394929d9cf87bb679d365920d2b0a6a1e"
+        }
+      ]
+    },
+    {
+      "name": "gallery-10",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/10.jpg",
+      "source_filename": "10.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 912450,
+      "source_sha256": "aeaf191fc478e1405f342af901bbfd3389d09015ae9639f87c164e53656b69f8",
+      "source_encoded_dimensions": [
+        2048,
+        1536
+      ],
+      "source_display_dimensions": [
+        2048,
+        1536
+      ],
+      "description": "A group gathered inside a room with a cross on the wall.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-10.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1350,
+          "bytes": 427046,
+          "sha256": "e83470ddac64ae09202ca2080926928f230ca8be10f8485062555247d0e1e9af"
+        },
+        {
+          "filename": "gallery-10-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 140158,
+          "sha256": "4b2a635dad092ec7dcc9123b0ccacf7a08343834fd7974938d573b10ac89fe80"
+        }
+      ]
+    },
+    {
+      "name": "gallery-11",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/11.jpg",
+      "source_filename": "11.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 495364,
+      "source_sha256": "a4694b324791f633a2f7959c592097146d8e1d486d98eb8f711ae33bff02d679",
+      "source_encoded_dimensions": [
+        2048,
+        1536
+      ],
+      "source_display_dimensions": [
+        2048,
+        1536
+      ],
+      "description": "A group gathered around a table on an outdoor deck.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-11.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1350,
+          "bytes": 547858,
+          "sha256": "20757fba75cc04acdedcbf14724e21a51e259c10d4e0e6b2de74d9a51d391b35"
+        },
+        {
+          "filename": "gallery-11-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 198682,
+          "sha256": "c3f1ead20159f63c185484368ba6cf25eed67254a0c1c223a512418db07b091c"
+        }
+      ]
+    },
+    {
+      "name": "gallery-12",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/12.jpg",
+      "source_filename": "12.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 139774,
+      "source_sha256": "909a62652d5c1c168c932c3db8c5dec309394b4e139d844b122f04cc5119cc8f",
+      "source_encoded_dimensions": [
+        1280,
+        960
+      ],
+      "source_display_dimensions": [
+        1280,
+        960
+      ],
+      "description": "A group standing together indoors under a MANNA banner.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-12.webp",
+          "mime_type": "image/webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 129062,
+          "sha256": "2d632a60cfdbbffac606547425c5987559c459c4363abcb82b7e0c6aea07f7af"
+        },
+        {
+          "filename": "gallery-12-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 87476,
+          "sha256": "fc1820af66a946e6994f6c58c90e2ad3461a708567f2cf60479dae0606addbec"
+        }
+      ]
+    },
+    {
+      "name": "gallery-13",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/13.jpg",
+      "source_filename": "13.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 101989,
+      "source_sha256": "5c196955ed32bfc2f57a813a5c98d44402ef0e354118a780fda7888cf6da838c",
+      "source_encoded_dimensions": [
+        1440,
+        960
+      ],
+      "source_display_dimensions": [
+        1440,
+        960
+      ],
+      "description": "Two adults and a child together indoors.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-13.webp",
+          "mime_type": "image/webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 82276,
+          "sha256": "d25ecb9e8279b6187edc9abbb0fe23d4720854d7c9dd0123d8ba070785e4b1c2"
+        },
+        {
+          "filename": "gallery-13-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 46960,
+          "sha256": "3cd3b554a52d950b46c3ab197aab821abdfc6be7317c369cc87dde2d7e451c2f"
+        }
+      ]
+    },
+    {
+      "name": "gallery-14",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/14.jpg",
+      "source_filename": "14.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 44145145,
+      "source_sha256": "39cf56b60f5b438721b37ad6922867bbd9f0fe04a76449983e85822f82283aa7",
+      "source_encoded_dimensions": [
+        9504,
+        6336
+      ],
+      "source_display_dimensions": [
+        9504,
+        6336
+      ],
+      "description": "A large group standing in a circle under a wooden pavilion.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-14.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1200,
+          "bytes": 247654,
+          "sha256": "2477dfb17ec1b92fbf272e87b4f153f4858d7c35a3c44af94719881d11e417eb"
+        },
+        {
+          "filename": "gallery-14-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 106074,
+          "sha256": "282ae9b55ca93c900bbef26d62ac779978184b96643e408880263e596d906807"
+        }
+      ]
+    },
+    {
+      "name": "gallery-15",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/15.jpg",
+      "source_filename": "15.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 41763273,
+      "source_sha256": "2c3123db1e0a0a1cf80e2a1fab8539ca107578b839aaa8719489bc3602ecc75a",
+      "source_encoded_dimensions": [
+        9504,
+        6336
+      ],
+      "source_display_dimensions": [
+        9504,
+        6336
+      ],
+      "description": "Four people standing together under a wooden pavilion.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-15.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1200,
+          "bytes": 249146,
+          "sha256": "b08b50a892dbe7d940b7d1094dd17bd5c73b297405d40eae71854cd0cba107f4"
+        },
+        {
+          "filename": "gallery-15-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 98186,
+          "sha256": "e22a5692a0cd382abf507fc46c74077e2e315d88227513ed27a4031349035d2e"
+        }
+      ]
+    },
+    {
+      "name": "gallery-16",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/16.jpg",
+      "source_filename": "16.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 45325426,
+      "source_sha256": "36dbf0e5b090097afc1172dc74d926ea3a38108a5dec468fb0e1ecf3c7e82256",
+      "source_encoded_dimensions": [
+        9504,
+        6336
+      ],
+      "source_display_dimensions": [
+        9504,
+        6336
+      ],
+      "description": "A large group posing together under a wooden pavilion.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-16.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1200,
+          "bytes": 321144,
+          "sha256": "38d10dee326fafd3e16e6f2358b25bae4d92e47873a10faa613517b336a06bd8"
+        },
+        {
+          "filename": "gallery-16-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 119636,
+          "sha256": "e56a6c1655df8c5205aed3bc6c9cdff28c91488bac3ab74f42dc1866f81180ef"
+        }
+      ]
+    },
+    {
+      "name": "gallery-17",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/gallery/17.jpg",
+      "source_filename": "17.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 36017078,
+      "source_sha256": "1884de6e0e1bd9880a66a1effa6bce0bb48da634068473c8bcee3d695d9221a9",
+      "source_encoded_dimensions": [
+        8127,
+        5106
+      ],
+      "source_display_dimensions": [
+        8127,
+        5106
+      ],
+      "description": "A group wearing medals together on a grassy field.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "gallery-17.webp",
+          "mime_type": "image/webp",
+          "width": 1800,
+          "height": 1131,
+          "bytes": 632844,
+          "sha256": "c2bafbbbdbc2909a4fe3fe98df5a444426f651bbd7ca8f77b6aabe698692216d"
+        },
+        {
+          "filename": "gallery-17-960.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 603,
+          "bytes": 212458,
+          "sha256": "b12f09e9d17dcf17f229d011ab1b018249c7b43e31311812fb3212b920673154"
+        }
+      ]
+    },
+    {
+      "name": "feliks",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/people/feliks.jpg",
+      "source_filename": "feliks.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 1418823,
+      "source_sha256": "14a4844d89ca4dd1d3657f5be52ff23af3c432aba10f9ea9fbd1ddf8fd61af8b",
+      "source_encoded_dimensions": [
+        4016,
+        5020
+      ],
+      "source_display_dimensions": [
+        4016,
+        5020
+      ],
+      "description": "Studio portrait from the current official website.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "feliks.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 1200,
+          "bytes": 42270,
+          "sha256": "da38b98505cccff0d744d4bece930a5588e8ea27723f378da61551387e512c16"
+        },
+        {
+          "filename": "feliks-640.webp",
+          "mime_type": "image/webp",
+          "width": 512,
+          "height": 640,
+          "bytes": 20744,
+          "sha256": "d79c36bcba436c0aafe937b735226435a08a2f6c121c38801df429490da6ca30"
+        }
+      ]
+    },
+    {
+      "name": "jessica",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/people/jessica.jpg",
+      "source_filename": "jessica.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 11732388,
+      "source_sha256": "8ddbd98457e87597753b5be127e01943c51a708a1f17897716ecfec404363ba6",
+      "source_encoded_dimensions": [
+        4016,
+        5020
+      ],
+      "source_display_dimensions": [
+        4016,
+        5020
+      ],
+      "description": "Studio portrait from the current official website.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "jessica.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 1200,
+          "bytes": 97276,
+          "sha256": "bfc4c8c40bf03b798ac96b354f3bf0bc74090d0c4529b2356938cb5ce57e8c31"
+        },
+        {
+          "filename": "jessica-640.webp",
+          "mime_type": "image/webp",
+          "width": 512,
+          "height": 640,
+          "bytes": 35990,
+          "sha256": "956b0326115732d7f1234cc5784b2c82edaeaf4ab77e3b480071d8b182111e09"
+        }
+      ]
+    },
+    {
+      "name": "andrey",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/images/people/andrey.jpg",
+      "source_filename": "andrey.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 12893524,
+      "source_sha256": "563e59b594172b64b77d8b01ed0cee024c3a58ce4d5b6587ef68f476dd22dfe2",
+      "source_encoded_dimensions": [
+        4016,
+        5020
+      ],
+      "source_display_dimensions": [
+        4016,
+        5020
+      ],
+      "description": "Studio portrait from the current official website.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "andrey.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 1200,
+          "bytes": 76242,
+          "sha256": "581c03f15a587628149189c76b4e633ab7f90d69e12f0d260ad44727b8204d59"
+        },
+        {
+          "filename": "andrey-640.webp",
+          "mime_type": "image/webp",
+          "width": 512,
+          "height": 640,
+          "bytes": 31206,
+          "sha256": "8d7decfc9be452f8c4587d058823c6e2be179a605567e2d6e3f444d22236c6f8"
+        }
+      ]
+    },
+    {
+      "name": "andrey-supplied-portrait",
+      "source_kind": "user_attachment",
+      "source_url": null,
+      "source_filename": "DSC_5865.jpeg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 3437539,
+      "source_sha256": "6ffc8fff992df4250c2b16d538c9f6fb141622dd62b96f052b625a6720c87638",
+      "source_encoded_dimensions": [
+        4016,
+        5020
+      ],
+      "source_display_dimensions": [
+        4016,
+        5020
+      ],
+      "description": "User-supplied studio portrait.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "andrey-supplied-portrait.webp",
+          "mime_type": "image/webp",
+          "width": 960,
+          "height": 1200,
+          "bytes": 71586,
+          "sha256": "3b6b748d1c6fe6d7b7590f4df9d7ab85c6870a800a075427a3d600b788b96a26"
+        },
+        {
+          "filename": "andrey-supplied-portrait-640.webp",
+          "mime_type": "image/webp",
+          "width": 512,
+          "height": 640,
+          "bytes": 27988,
+          "sha256": "efef5c88828492d06f8a9e01501aa97fd4e07117b848bf7dc8fb80c17378f314"
+        }
+      ]
+    },
+    {
+      "name": "andrey-supplied-candid",
+      "source_kind": "user_attachment",
+      "source_url": null,
+      "source_filename": "IMG_4859.jpg",
+      "source_mime_type": "image/jpeg",
+      "source_bytes": 73847,
+      "source_sha256": "363131dfd528c7ecefb18ad7c589026853c2c21b9e996783d63236e25bff32d0",
+      "source_encoded_dimensions": [
+        481,
+        640
+      ],
+      "source_display_dimensions": [
+        481,
+        640
+      ],
+      "description": "User-supplied candid photograph.",
+      "processing": "EXIF orientation normalization, proportional resizing and WebP encoding; no cropping or generative editing.",
+      "files": [
+        {
+          "filename": "andrey-supplied-candid.webp",
+          "mime_type": "image/webp",
+          "width": 481,
+          "height": 640,
+          "bytes": 24672,
+          "sha256": "c4120f776cd5e345fa2047496ab6d1b9ce6f5e70d6643ae620bee40ba665509a"
+        },
+        {
+          "filename": "andrey-supplied-candid-640.webp",
+          "mime_type": "image/webp",
+          "width": 481,
+          "height": 640,
+          "bytes": 24672,
+          "sha256": "c4120f776cd5e345fa2047496ab6d1b9ce6f5e70d6643ae620bee40ba665509a"
+        }
+      ]
+    },
+    {
+      "name": "logo",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/logo-exodus.svg",
+      "source_mime_type": "image/svg+xml",
+      "source_bytes": 5629,
+      "source_dimensions": [
+        1920,
+        1080
+      ],
+      "processing": "Original SVG paths, transforms and colors preserved. logo.svg trims only excess transparent canvas; logo-original.svg preserves original bytes.",
+      "files": [
+        {
+          "filename": "logo.svg",
+          "mime_type": "image/svg+xml",
+          "width": 772,
+          "height": 576,
+          "bytes": 5629,
+          "sha256": "dd2fd53e93365ba513ab120b4d1aa60c02b0dd51594ce2ba4434bda4944a1629"
+        },
+        {
+          "filename": "logo-original.svg",
+          "mime_type": "image/svg+xml",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 5629,
+          "sha256": "73e644b0c07d897eae5e092ec16459c5970e8f77b3412e51b7e392f966cb3ea8"
+        }
+      ]
+    },
+    {
+      "name": "Raleway Latin variable font",
+      "source_kind": "official_google_fonts",
+      "source_stylesheet_url": "https://fonts.googleapis.com/css2?family=Raleway:wght@400..800&display=swap",
+      "font_family": "Raleway",
+      "font_style": "normal",
+      "font_weight": "400 800",
+      "license": "SIL Open Font License 1.1",
+      "files": [
+        {
+          "source_url": "https://fonts.gstatic.com/s/raleway/v37/1Ptug8zYS_SKggPNyC0ITw.woff2",
+          "filename": "raleway-latin.woff2",
+          "mime_type": "font/woff2",
+          "bytes": 48264,
+          "sha256": "b1bef1f03a77a36fc257c5525e32a1dd621bb6f935b743a419da7ed0b18dc8f5"
+        },
+        {
+          "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/raleway/OFL.txt",
+          "filename": "raleway-OFL.txt",
+          "mime_type": "text/plain; charset=utf-8",
+          "bytes": 4497,
+          "sha256": "7e946cf1171784d1015279e7dc35f827957a6b5d1f1f659ae0c98e5f5e37ed9b"
+        }
+      ]
+    },
+    {
+      "name": "Feliks testimony video",
+      "source_kind": "official_public_website",
+      "source_url": "https://www.exodusrecovery.org/videos/feliks.mp4",
+      "source_mime_type": "video/mp4",
+      "source_bytes": 23271935,
+      "source_sha256": "caa5bdb6361ff54cba56df0d329d79f8b7c57812c747d154ce680baf754205a5",
+      "processing": "Byte-identical download of the public official video; no editing or re-encoding.",
+      "verified_media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24000/1001"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "86.655000",
+          "size": "23271935"
+        }
+      },
+      "files": [
+        {
+          "filename": "feliks-testimony.mp4",
+          "mime_type": "video/mp4",
+          "bytes": 23271935,
+          "sha256": "caa5bdb6361ff54cba56df0d329d79f8b7c57812c747d154ce680baf754205a5"
+        }
+      ]
+    }
+  ]
+}
